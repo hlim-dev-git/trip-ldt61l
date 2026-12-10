@@ -15,6 +15,6 @@ function b(s){var x=atob(s),u=new Uint8Array(x.length);for(var i=0;i<x.length;i+
  }catch(e){m.textContent='링크가 올바르지 않아요. 받은 링크 전체를 그대로 열어주세요.';return}
  try{localStorage.setItem('tk26b',k)}catch(e){}
  var h=new TextDecoder().decode(pt).replace('</body>',"<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^=\"#\"]');if(!a)return;e.preventDefault();var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth'});});<\/script>"+'</body>');
- document.open();document.write(h);document.close();
+ m.remove();document.open();document.write(h);document.close();
 })();
 </script></body></html>
